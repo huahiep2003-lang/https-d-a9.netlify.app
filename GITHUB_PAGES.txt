@@ -1,0 +1,14 @@
+GITHUB PAGES
+
+1. Create a PUBLIC GitHub repository.
+2. Upload all files/folders from this project using "Add file -> Upload files".
+3. Commit to the main branch.
+4. Open Settings -> Pages.
+5. Under Build and deployment, choose GitHub Actions.
+6. The included workflow builds and deploys automatically.
+
+IMPORTANT:
+This deployment gives you a working static site. Real Admin/User authentication,
+Admin Keys, usage limits, and database-backed permissions cannot be made secure
+with GitHub Pages alone. They require a backend/auth service. The frontend must
+never contain a master Admin password/key.
